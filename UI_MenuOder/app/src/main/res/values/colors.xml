@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="green_primary">#125C38</color> <color name="green_light">#E8F5E9</color>   <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_text">#888888</color>      <color name="gray_bg">#F5F5F5</color>        <color name="blue_pastel">#DFF3FC</color>
+    <color name="orange_pastel">#FFF3E0</color>
+    <color name="green_pastel">#E8F5E9</color>
+    <color name="purple_pastel">#F3E5F5</color>
+
+    <color name="status_orange">#FFA000</color>  <color name="status_green">#00C853</color>   </resources>
